@@ -8,19 +8,11 @@
   "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
  },
  {
-  "id": "1797264516644-actions",
-  "t": "2026-12-14T16:08:36Z",
+  "id": "1797286194902-actions",
+  "t": "2026-12-14T22:09:54Z",
   "host": "actions",
   "level": "warn",
   "kind": "takeover",
   "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
- },
- {
-  "id": "1797266210669-aws",
-  "t": "2026-12-14T16:36:50Z",
-  "host": "aws",
-  "level": "info",
-  "kind": "started",
-  "text": "Watcher started on aws: checking every 30s"
  }
 ]
