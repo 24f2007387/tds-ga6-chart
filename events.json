@@ -14,5 +14,13 @@
   "level": "warn",
   "kind": "takeover",
   "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
+ },
+ {
+  "id": "1797456630570-aws",
+  "t": "2026-12-16T21:30:30Z",
+  "host": "aws",
+  "level": "success",
+  "kind": "chart_open",
+  "text": "Chart is OPEN \u2014 aws watcher is extracting and submitting now"
  }
 ]
