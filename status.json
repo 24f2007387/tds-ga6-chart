@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T00:12:54Z",
- "active": true,
+ "updated": "2026-12-17T00:31:33Z",
+ "active": false,
  "score": 0,
- "note": "chart open",
+ "note": "no chart open",
  "host": "aws"
 }
