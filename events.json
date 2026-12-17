@@ -158,5 +158,13 @@
   "level": "success",
   "kind": "chart_open",
   "text": "Chart is OPEN \u2014 aws watcher is extracting and submitting now"
+ },
+ {
+  "id": "1797538653848-aws",
+  "t": "2026-12-17T20:17:33Z",
+  "host": "aws",
+  "level": "warn",
+  "kind": "graded",
+  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
  }
 ]
