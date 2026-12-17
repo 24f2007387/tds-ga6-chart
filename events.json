@@ -240,9 +240,9 @@
   "text": "All 8 attempts used while the chart was open; still watching"
  },
  {
-  "id": "1797543644113-aws",
-  "t": "2026-12-17T21:40:44Z",
-  "host": "aws",
+  "id": "1797545838979-actions",
+  "t": "2026-12-17T22:17:18Z",
+  "host": "actions",
   "level": "error",
   "kind": "attempt_cap",
   "text": "All 8 attempts used while the chart was open; still watching"
