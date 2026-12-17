@@ -436,7 +436,7 @@ def find_assignment(objs, text):
                 for k, v in o.items():
                     if re.fullmatch(r"assignment(_?id)?", str(k), re.I) and isinstance(v, str) and v:
                         return v
-    m = re.search(r"(?:assignment|ID)\s*(?:id)?\s*[:#]?\s*([A-Za-z0-9][A-Za-z0-9_-]{3,40})", text, re.I)
+    m = re.search(r"\b(?:assignment|ID)\s*(?:id)?\s*[:#]?\s*([A-Za-z0-9][A-Za-z0-9_-]{3,40})", text, re.I)
     return m.group(1) if m else None
 
 
@@ -556,7 +556,7 @@ def gemini_extract(dump, shots, partial, assignment_hint):
     body = {"contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
                                  "maxOutputTokens": 2048}}
-    for model in dict.fromkeys([GEMINI_MODEL, "gemini-2.5-flash"]):
+    for model in dict.fromkeys([GEMINI_MODEL, "gemini-3.5-flash", "gemini-3.5-flash-lite"]):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
             code, raw = http_abs("POST", url, body, {"x-goog-api-key": GEMINI_KEY}, timeout=120)
@@ -636,6 +636,8 @@ def extract():
                 assignment = llm["assignment"]
             log(f"after fallback: {len(values)} dates")
     if not values or not assignment:
+        snippet = re.sub(r"\s+", " ", dump["page"].get("text", "")).strip()[:200]
+        log(f"diagnostic page snippet: {snippet!r}")
         raise RuntimeError(f"could not extract assignment/values (assignment={assignment!r}, dates={len(values)})")
     return {"assignment": assignment, "values": {k: int(round(v)) for k, v in values.items()}}
 
