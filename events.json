@@ -264,83 +264,11 @@
   "text": "Watcher started on aws: checking every 30s"
  },
  {
-  "id": "1797628568154-aws",
-  "t": "2026-12-18T21:16:08Z",
-  "host": "aws",
-  "level": "success",
-  "kind": "chart_open",
-  "text": "Chart is OPEN \u2014 aws watcher is extracting and submitting now"
- },
- {
-  "id": "1797628817438-aws",
-  "t": "2026-12-18T21:20:17Z",
-  "host": "aws",
+  "id": "1797631223401-actions",
+  "t": "2026-12-18T22:00:23Z",
+  "host": "actions",
   "level": "warn",
-  "kind": "graded",
-  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
- },
- {
-  "id": "1797628996009-aws",
-  "t": "2026-12-18T21:23:16Z",
-  "host": "aws",
-  "level": "warn",
-  "kind": "graded",
-  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
- },
- {
-  "id": "1797629247108-aws",
-  "t": "2026-12-18T21:27:27Z",
-  "host": "aws",
-  "level": "warn",
-  "kind": "graded",
-  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
- },
- {
-  "id": "1797629477349-aws",
-  "t": "2026-12-18T21:31:17Z",
-  "host": "aws",
-  "level": "warn",
-  "kind": "graded",
-  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
- },
- {
-  "id": "1797629659131-aws",
-  "t": "2026-12-18T21:34:19Z",
-  "host": "aws",
-  "level": "warn",
-  "kind": "graded",
-  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
- },
- {
-  "id": "1797629837534-aws",
-  "t": "2026-12-18T21:37:17Z",
-  "host": "aws",
-  "level": "warn",
-  "kind": "graded",
-  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
- },
- {
-  "id": "1797630093168-aws",
-  "t": "2026-12-18T21:41:33Z",
-  "host": "aws",
-  "level": "warn",
-  "kind": "graded",
-  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
- },
- {
-  "id": "1797630280836-aws",
-  "t": "2026-12-18T21:44:40Z",
-  "host": "aws",
-  "level": "warn",
-  "kind": "graded",
-  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
- },
- {
-  "id": "1797630313105-aws",
-  "t": "2026-12-18T21:45:13Z",
-  "host": "aws",
-  "level": "error",
-  "kind": "attempt_cap",
-  "text": "All 8 attempts used while the chart was open; still watching"
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
  }
 ]
