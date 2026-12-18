@@ -13148,3 +13148,11 @@
 2026-12-18 22:28:17 after fallback: 6 dates
 2026-12-18 22:28:18 graded: 0/12 exact, best mark 0
 2026-12-18 22:28:18 EVENT [warn] graded: Submitted 6 dates: 0/12 exact, best mark 0
+2026-12-18 22:28:50 chart is OPEN (best so far 0, attempt 8/8)
+2026-12-18 22:29:12 extraction incomplete (assignment='3b81b86710eba561924ce42f', 0/? dates); trying LLM fallback
+2026-12-18 22:29:12 gemini fallback gemini-flash-latest HTTP 429
+2026-12-18 22:31:12 gemini fallback error: TimeoutError
+2026-12-18 22:31:13 gemini fallback (gemini-3.5-flash-lite): 6 dates
+2026-12-18 22:31:13 after fallback: 6 dates
+2026-12-18 22:31:14 graded: 0/12 exact, best mark 0
+2026-12-18 22:31:14 EVENT [warn] graded: Submitted 6 dates: 0/12 exact, best mark 0
