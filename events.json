@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797469651738-aws",
-  "t": "2026-12-17T01:07:31Z",
-  "host": "aws",
-  "level": "error",
-  "kind": "status_error",
-  "text": "3 status checks in a row failed (RuntimeError: status HTTP 500)"
- },
- {
   "id": "1797469900440-aws",
   "t": "2026-12-17T01:11:40Z",
   "host": "aws",
@@ -478,5 +470,13 @@
   "level": "warn",
   "kind": "takeover",
   "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
+ },
+ {
+  "id": "1797719857559-actions",
+  "t": "2026-12-19T22:37:37Z",
+  "host": "actions",
+  "level": "success",
+  "kind": "done",
+  "text": "Full mark recorded (score 1). Watcher stopped."
  }
 ]
