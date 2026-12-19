@@ -240,8 +240,15 @@ def status():
 # ---------------------------------------------------------------- extraction
 JS_DUMP = r"""
 () => {
-  const out = {title: document.title, text: document.body.innerText.slice(0, 20000), libs: {}, nodes: []};
-  try { if (window.Chart && Chart.instances) out.libs.chartjs = Object.values(Chart.instances).map(c => ({type: c.config.type, labels: c.data.labels, datasets: c.data.datasets.map(d => ({label: d.label, data: d.data}))})); } catch (e) {}
+  const out = {title: document.title, text: document.body.innerText.slice(0, 20000), libs: {}, nodes: [],
+               scripts: [...document.scripts].map(s => s.textContent).filter(Boolean).join('\n').slice(0, 40000),
+               counts: {svg: document.querySelectorAll('svg').length, canvas: document.querySelectorAll('canvas').length,
+                        img: document.querySelectorAll('img').length, iframe: document.querySelectorAll('iframe').length}};
+  try {
+    let charts = window.Chart && Chart.instances ? Object.values(Chart.instances) : [];
+    if (!charts.length && window.Chart && Chart.getChart) charts = [...document.querySelectorAll('canvas')].map(c => Chart.getChart(c)).filter(Boolean);
+    if (charts.length) out.libs.chartjs = charts.map(c => ({type: c.config.type, labels: c.data.labels, datasets: c.data.datasets.map(d => ({label: d.label, data: d.data}))}));
+  } catch (e) {}
   try { const l = []; document.querySelectorAll('.js-plotly-plot').forEach(el => l.push((el.data||[]).map(({x,y,name,text,customdata}) => ({x,y,name,text,customdata})))); if (l.length) out.libs.plotly = l; } catch (e) {}
   try { if (window.echarts) out.libs.echarts = [...document.querySelectorAll('div')].map(d => echarts.getInstanceByDom(d)).filter(Boolean).map(c => c.getOption()); } catch (e) {}
   try { if (window.Highcharts) out.libs.highcharts = Highcharts.charts.filter(Boolean).map(c => c.series.map(s => ({name: s.name, data: s.options.data}))); } catch (e) {}
@@ -273,8 +280,9 @@ JS_TARGETS = r"""
 """
 
 JS_TIP = r"""
-() => [...document.querySelectorAll('[role=tooltip], [class*=tooltip i], [class*=Tooltip], .tippy-box, .hovertext')]
-  .filter(e => e.offsetParent !== null || e.getBBox).map(e => (e.innerText || e.textContent || '').trim()).filter(Boolean).join(' | ').slice(0, 300)
+() => [...document.querySelectorAll('[role=tooltip], [class*=tooltip i], [id*=tooltip i], [class*=Tooltip], .tippy-box, .hovertext')]
+  .filter(e => { const st = getComputedStyle(e); return st.display !== 'none' && st.visibility !== 'hidden' && st.opacity !== '0'; })
+  .map(e => (e.innerText || e.textContent || '').trim()).filter(Boolean).join(' | ').slice(0, 300)
 """
 
 
@@ -312,6 +320,16 @@ def browser_dump():
         pg.goto(f"{BASE}/questionData?{QUERY}", wait_until="networkidle", timeout=60_000)
         pg.wait_for_timeout(2500)
         dump["page"] = pg.evaluate(JS_DUMP)
+        for fr in pg.frames[1:]:
+            try:
+                fd = fr.evaluate(JS_DUMP)
+                dump["page"]["text"] += "\n" + fd.get("text", "")
+                dump["page"]["scripts"] += "\n" + fd.get("scripts", "")
+                dump["page"]["nodes"].extend(fd.get("nodes", []))
+                for k, v in fd.get("libs", {}).items():
+                    dump["page"]["libs"].setdefault(k, []).extend(v if isinstance(v, list) else [v])
+            except Exception:
+                pass
         try:
             shots.append(pg.screenshot(full_page=True, type="png"))
         except Exception:
@@ -556,7 +574,7 @@ def gemini_extract(dump, shots, partial, assignment_hint):
     body = {"contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
                                  "maxOutputTokens": 2048}}
-    for model in dict.fromkeys([GEMINI_MODEL, "gemini-3.5-flash", "gemini-3.5-flash-lite"]):
+    for model in dict.fromkeys(["gemini-3-flash-preview", "gemini-3.5-flash-lite", GEMINI_MODEL]):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
             code, raw = http_abs("POST", url, body, {"x-goog-api-key": GEMINI_KEY}, timeout=120)
@@ -612,7 +630,7 @@ def extract():
         j = parse_json_safe(r["body"])
         if j is not None:
             objs.append(j)
-    text = dump["page"].get("text", "") + " " + " ".join(dump["tooltips"])
+    text = dump["page"].get("text", "") + " " + " ".join(dump["tooltips"]) + " " + dump["page"].get("scripts", "")
     values = direct_values(objs)
     if len(values) < 3:
         tv = text_values(collect_strings(objs, [text]))
@@ -624,8 +642,10 @@ def extract():
     # a partial answer that repeats every attempt is worse than a filled-in one.
     need_llm = len(values) < 3 or not assignment or (expected and len(values) < len(expected))
     if need_llm:
+        cnt = dump["page"].get("counts", {})
         log(f"extraction incomplete (assignment={assignment!r}, "
-            f"{len(values)}/{len(expected) if expected else '?'} dates); trying LLM fallback")
+            f"{len(values)}/{len(expected) if expected else '?'} dates, "
+            f"dom={cnt}, resp={len(dump['responses'])}, tips={len(dump['tooltips'])}); trying LLM fallback")
         llm = claude_extract(dump, shots, values, assignment) or gemini_extract(dump, shots, values, assignment)
         if llm:
             merged = dict(llm.get("values", {}))
