@@ -16121,346 +16121,147 @@
 2026-12-19 21:54:21 no chart open
 2026-12-19 21:54:51 no chart open
 2026-12-19 21:55:22 no chart open
-2026-12-19 21:55:54 no chart open
-2026-12-19 21:56:25 no chart open
-2026-12-19 21:56:55 no chart open
-2026-12-19 21:57:26 no chart open
-2026-12-19 21:57:57 no chart open
-2026-12-19 21:58:27 no chart open
-2026-12-19 21:58:58 no chart open
-2026-12-19 21:59:28 no chart open
-2026-12-19 21:59:59 no chart open
-2026-12-19 22:00:30 no chart open
-2026-12-19 22:01:00 no chart open
-2026-12-19 22:01:31 no chart open
-2026-12-19 22:02:01 no chart open
-2026-12-19 22:02:32 no chart open
-2026-12-19 22:03:03 no chart open
-2026-12-19 22:03:35 no chart open
-2026-12-19 22:04:06 no chart open
-2026-12-19 22:04:36 no chart open
-2026-12-19 22:05:07 no chart open
-2026-12-19 22:05:37 no chart open
-2026-12-19 22:06:08 no chart open
-2026-12-19 22:06:39 no chart open
-2026-12-19 22:07:09 no chart open
-2026-12-19 22:07:40 no chart open
-2026-12-19 22:08:14 no chart open
-2026-12-19 22:08:45 no chart open
-2026-12-19 22:09:15 no chart open
-2026-12-19 22:09:46 no chart open
-2026-12-19 22:10:16 no chart open
-2026-12-19 22:10:47 no chart open
-2026-12-19 22:11:19 no chart open
-2026-12-19 22:11:50 no chart open
-2026-12-19 22:12:20 no chart open
-2026-12-19 22:12:51 no chart open
-2026-12-19 22:13:22 no chart open
-2026-12-19 22:13:52 no chart open
-2026-12-19 22:14:23 no chart open
-2026-12-19 22:14:53 no chart open
-2026-12-19 22:15:24 no chart open
-2026-12-19 22:15:55 no chart open
-2026-12-19 22:16:25 no chart open
-2026-12-19 22:16:56 no chart open
-2026-12-19 22:17:27 no chart open
-2026-12-19 22:17:58 no chart open
-2026-12-19 22:18:28 no chart open
-2026-12-19 22:19:00 no chart open
-2026-12-19 22:19:31 no chart open
-2026-12-19 22:20:02 no chart open
-2026-12-19 22:20:32 no chart open
-2026-12-19 22:21:03 no chart open
-2026-12-19 22:21:34 no chart open
-2026-12-19 22:22:05 no chart open
-2026-12-19 22:22:35 no chart open
-2026-12-19 22:23:06 no chart open
-2026-12-19 22:23:36 no chart open
-2026-12-19 22:24:07 no chart open
-2026-12-19 22:24:38 no chart open
-2026-12-19 22:25:08 no chart open
-2026-12-19 22:25:39 no chart open
-2026-12-19 22:26:09 no chart open
-2026-12-19 22:26:42 no chart open
-2026-12-19 22:27:12 no chart open
-2026-12-19 22:27:43 no chart open
-2026-12-19 22:28:13 no chart open
-2026-12-19 22:28:44 no chart open
-2026-12-19 22:29:15 no chart open
-2026-12-19 22:29:45 no chart open
-2026-12-19 22:30:16 no chart open
-2026-12-19 22:30:46 no chart open
-2026-12-19 22:31:17 no chart open
-2026-12-19 22:31:48 no chart open
-2026-12-19 22:32:18 no chart open
-2026-12-19 22:32:49 no chart open
-2026-12-19 22:33:19 no chart open
-2026-12-19 22:33:50 no chart open
-2026-12-19 22:34:22 no chart open
-2026-12-19 22:34:53 no chart open
-2026-12-19 22:35:23 no chart open
-2026-12-19 22:35:54 no chart open
-2026-12-19 22:36:25 no chart open
-2026-12-19 22:36:55 no chart open
-2026-12-19 22:37:26 no chart open
-2026-12-19 22:37:56 no chart open
-2026-12-19 22:38:27 no chart open
-2026-12-19 22:38:58 no chart open
-2026-12-19 22:39:28 no chart open
-2026-12-19 22:39:59 no chart open
-2026-12-19 22:40:29 no chart open
-2026-12-19 22:41:00 no chart open
-2026-12-19 22:41:31 no chart open
-2026-12-19 22:42:03 no chart open
-2026-12-19 22:42:33 no chart open
-2026-12-19 22:43:04 no chart open
-2026-12-19 22:43:35 no chart open
-2026-12-19 22:44:05 no chart open
-2026-12-19 22:44:36 no chart open
-2026-12-19 22:45:06 no chart open
-2026-12-19 22:45:40 no chart open
-2026-12-19 22:46:11 no chart open
-2026-12-19 22:46:41 no chart open
-2026-12-19 22:47:12 no chart open
-2026-12-19 22:47:42 no chart open
-2026-12-19 22:48:13 no chart open
-2026-12-19 22:48:44 no chart open
-2026-12-19 22:49:14 no chart open
-2026-12-19 22:49:46 no chart open
-2026-12-19 22:50:17 no chart open
-2026-12-19 22:50:48 no chart open
-2026-12-19 22:51:18 no chart open
-2026-12-19 22:51:49 no chart open
-2026-12-19 22:52:19 no chart open
-2026-12-19 22:52:50 no chart open
-2026-12-19 22:53:21 no chart open
-2026-12-19 22:53:51 no chart open
-2026-12-19 22:54:22 no chart open
-2026-12-19 22:54:52 no chart open
-2026-12-19 22:55:23 no chart open
-2026-12-19 22:55:54 no chart open
-2026-12-19 22:56:24 no chart open
-2026-12-19 22:56:55 no chart open
-2026-12-19 22:57:27 no chart open
-2026-12-19 22:57:58 no chart open
-2026-12-19 22:58:28 no chart open
-2026-12-19 22:58:59 no chart open
-2026-12-19 22:59:29 no chart open
-2026-12-19 23:00:00 no chart open
-2026-12-19 23:00:31 no chart open
-2026-12-19 23:01:01 no chart open
-2026-12-19 23:01:32 no chart open
-2026-12-19 23:02:02 no chart open
-2026-12-19 23:02:33 no chart open
-2026-12-19 23:03:04 no chart open
-2026-12-19 23:03:34 no chart open
-2026-12-19 23:04:05 no chart open
-2026-12-19 23:04:35 no chart open
-2026-12-19 23:05:08 no chart open
-2026-12-19 23:05:38 no chart open
-2026-12-19 23:06:09 no chart open
-2026-12-19 23:06:39 no chart open
-2026-12-19 23:07:10 no chart open
-2026-12-19 23:07:41 no chart open
-2026-12-19 23:08:11 no chart open
-2026-12-19 23:08:42 no chart open
-2026-12-19 23:09:12 no chart open
-2026-12-19 23:09:43 no chart open
-2026-12-19 23:10:14 no chart open
-2026-12-19 23:10:44 no chart open
-2026-12-19 23:11:15 no chart open
-2026-12-19 23:11:45 no chart open
-2026-12-19 23:12:16 no chart open
-2026-12-19 23:12:48 no chart open
-2026-12-19 23:13:19 no chart open
-2026-12-19 23:13:49 no chart open
-2026-12-19 23:14:20 no chart open
-2026-12-19 23:14:51 no chart open
-2026-12-19 23:15:21 no chart open
-2026-12-19 23:15:52 no chart open
-2026-12-19 23:16:22 no chart open
-2026-12-19 23:16:53 no chart open
-2026-12-19 23:17:24 no chart open
-2026-12-19 23:17:54 no chart open
-2026-12-19 23:18:25 no chart open
-2026-12-19 23:18:55 no chart open
-2026-12-19 23:19:26 no chart open
-2026-12-19 23:19:57 no chart open
-2026-12-19 23:20:29 no chart open
-2026-12-19 23:20:59 no chart open
-2026-12-19 23:21:30 no chart open
-2026-12-19 23:22:01 no chart open
-2026-12-19 23:22:31 no chart open
-2026-12-19 23:23:02 no chart open
-2026-12-19 23:23:32 no chart open
-2026-12-19 23:24:03 no chart open
-2026-12-19 23:24:34 no chart open
-2026-12-19 23:25:04 no chart open
-2026-12-19 23:25:35 no chart open
-2026-12-19 23:26:05 no chart open
-2026-12-19 23:26:36 no chart open
-2026-12-19 23:27:07 no chart open
-2026-12-19 23:27:37 no chart open
-2026-12-19 23:28:10 no chart open
-2026-12-19 23:28:40 no chart open
-2026-12-19 23:29:11 no chart open
-2026-12-19 23:29:41 no chart open
-2026-12-19 23:30:12 no chart open
-2026-12-19 23:30:42 no chart open
-2026-12-19 23:31:13 no chart open
-2026-12-19 23:31:44 no chart open
-2026-12-19 23:32:14 no chart open
-2026-12-19 23:32:45 no chart open
-2026-12-19 23:33:15 no chart open
-2026-12-19 23:33:46 no chart open
-2026-12-19 23:34:17 no chart open
-2026-12-19 23:34:47 no chart open
-2026-12-19 23:35:18 no chart open
-2026-12-19 23:35:50 no chart open
-2026-12-19 23:36:21 no chart open
-2026-12-19 23:36:51 no chart open
-2026-12-19 23:37:22 no chart open
-2026-12-19 23:37:52 no chart open
-2026-12-19 23:38:23 no chart open
-2026-12-19 23:38:54 no chart open
-2026-12-19 23:39:24 no chart open
-2026-12-19 23:39:55 no chart open
-2026-12-19 23:40:25 no chart open
-2026-12-19 23:40:56 no chart open
-2026-12-19 23:41:27 no chart open
-2026-12-19 23:41:57 no chart open
-2026-12-19 23:42:28 no chart open
-2026-12-19 23:42:58 no chart open
-2026-12-19 23:43:31 no chart open
-2026-12-19 23:44:01 no chart open
-2026-12-19 23:44:32 no chart open
-2026-12-19 23:45:02 no chart open
-2026-12-19 23:45:33 no chart open
-2026-12-19 23:46:04 no chart open
-2026-12-19 23:46:34 no chart open
-2026-12-19 23:47:05 no chart open
-2026-12-19 23:47:35 no chart open
-2026-12-19 23:48:06 no chart open
-2026-12-19 23:48:37 no chart open
-2026-12-19 23:49:07 no chart open
-2026-12-19 23:49:38 no chart open
-2026-12-19 23:50:08 no chart open
-2026-12-19 23:50:39 no chart open
-2026-12-19 23:51:11 no chart open
-2026-12-19 23:51:42 no chart open
-2026-12-19 23:52:12 no chart open
-2026-12-19 23:52:43 no chart open
-2026-12-19 23:53:14 no chart open
-2026-12-19 23:53:44 no chart open
-2026-12-19 23:54:15 no chart open
-2026-12-19 23:54:45 no chart open
-2026-12-19 23:55:16 no chart open
-2026-12-19 23:55:47 no chart open
-2026-12-19 23:56:17 no chart open
-2026-12-19 23:56:48 no chart open
-2026-12-19 23:57:18 no chart open
-2026-12-19 23:57:49 no chart open
-2026-12-19 23:58:20 no chart open
-2026-12-19 23:58:52 no chart open
-2026-12-19 23:59:22 no chart open
-2026-12-19 23:59:53 no chart open
-2026-12-20 00:00:23 no chart open
-2026-12-20 00:00:54 no chart open
-2026-12-20 00:01:25 no chart open
-2026-12-20 00:01:55 no chart open
-2026-12-20 00:02:26 no chart open
-2026-12-20 00:02:57 no chart open
-2026-12-20 00:03:27 no chart open
-2026-12-20 00:03:58 no chart open
-2026-12-20 00:04:28 no chart open
-2026-12-20 00:04:59 no chart open
-2026-12-20 00:05:30 no chart open
-2026-12-20 00:06:00 no chart open
-2026-12-20 00:06:33 no chart open
-2026-12-20 00:07:04 no chart open
-2026-12-20 00:07:34 no chart open
-2026-12-20 00:08:05 no chart open
-2026-12-20 00:08:35 no chart open
-2026-12-20 00:09:06 no chart open
-2026-12-20 00:09:37 no chart open
-2026-12-20 00:10:07 no chart open
-2026-12-20 00:10:38 no chart open
-2026-12-20 00:11:08 no chart open
-2026-12-20 00:11:39 no chart open
-2026-12-20 00:12:09 no chart open
-2026-12-20 00:12:40 no chart open
-2026-12-20 00:13:11 no chart open
-2026-12-20 00:13:41 no chart open
-2026-12-20 00:14:13 no chart open
-2026-12-20 00:14:44 no chart open
-2026-12-20 00:15:15 no chart open
-2026-12-20 00:15:45 no chart open
-2026-12-20 00:16:16 no chart open
-2026-12-20 00:16:46 no chart open
-2026-12-20 00:17:17 no chart open
-2026-12-20 00:17:48 no chart open
-2026-12-20 00:18:18 no chart open
-2026-12-20 00:18:49 no chart open
-2026-12-20 00:19:19 no chart open
-2026-12-20 00:19:50 no chart open
-2026-12-20 00:20:21 no chart open
-2026-12-20 00:20:51 no chart open
-2026-12-20 00:21:22 no chart open
-2026-12-20 00:21:54 no chart open
-2026-12-20 00:22:25 no chart open
-2026-12-20 00:22:55 no chart open
-2026-12-20 00:23:26 no chart open
-2026-12-20 00:23:57 no chart open
-2026-12-20 00:24:27 no chart open
-2026-12-20 00:24:58 no chart open
-2026-12-20 00:25:28 no chart open
-2026-12-20 00:25:59 no chart open
-2026-12-20 00:26:30 no chart open
-2026-12-20 00:27:00 no chart open
-2026-12-20 00:27:31 no chart open
-2026-12-20 00:28:01 no chart open
-2026-12-20 00:28:32 no chart open
-2026-12-20 00:29:03 no chart open
-2026-12-20 00:29:35 no chart open
-2026-12-20 00:30:05 no chart open
-2026-12-20 00:30:36 no chart open
-2026-12-20 00:31:07 no chart open
-2026-12-20 00:31:37 no chart open
-2026-12-20 00:32:08 no chart open
-2026-12-20 00:32:38 no chart open
-2026-12-20 00:33:09 no chart open
-2026-12-20 00:33:40 no chart open
-2026-12-20 00:34:10 no chart open
-2026-12-20 00:34:41 no chart open
-2026-12-20 00:35:11 no chart open
-2026-12-20 00:35:42 no chart open
-2026-12-20 00:36:13 no chart open
-2026-12-20 00:36:43 no chart open
-2026-12-19 22:20:38 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-19 22:20:38 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-19 22:20:41 full mark already recorded - nothing to do
-2026-12-19 22:20:41 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-19 22:21:56 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-19 22:21:57 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-19 22:22:00 full mark already recorded - nothing to do
-2026-12-19 22:22:00 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-19 22:23:37 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-19 22:23:37 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-19 22:23:39 full mark already recorded - nothing to do
-2026-12-19 22:23:39 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-19 22:24:47 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-19 22:24:48 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-19 22:24:50 full mark already recorded - nothing to do
-2026-12-19 22:24:50 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-19 22:26:05 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-19 22:26:05 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-19 22:26:09 full mark already recorded - nothing to do
-2026-12-19 22:26:09 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-19 22:27:28 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-19 22:27:29 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-19 22:27:31 full mark already recorded - nothing to do
-2026-12-19 22:27:31 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
-2026-12-19 22:29:03 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
-2026-12-19 22:29:03 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
-2026-12-19 22:29:07 full mark already recorded - nothing to do
-2026-12-19 22:29:07 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-19 19:07:18 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-19 21:56:49 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-19 21:56:52 chart is OPEN (best so far 0, attempt 1/8)
+2026-12-19 21:56:52 EVENT [success] chart_open: Chart is OPEN — actions watcher is extracting and submitting now
+2026-12-19 21:57:16 extraction incomplete (assignment='61d76c7e49c66a46670b0d87', 0/? dates, dom={'svg': 0, 'canvas': 1, 'img': 0, 'iframe': 0}, resp=0, tips=4); trying LLM fallback
+2026-12-19 21:57:25 gemini fallback: no JSON in reply
+2026-12-19 21:57:26 gemini fallback (gemini-3.5-flash-lite): 4 dates
+2026-12-19 21:57:26 after fallback: 4 dates
+2026-12-19 21:57:28 graded: 0/12 exact, best mark 0
+2026-12-19 21:57:28 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
+2026-12-19 21:58:00 chart is OPEN (best so far 0, attempt 2/8)
+2026-12-19 21:58:22 extraction incomplete (assignment='61d76c7e49c66a46670b0d87', 0/? dates, dom={'svg': 0, 'canvas': 1, 'img': 0, 'iframe': 0}, resp=0, tips=4); trying LLM fallback
+2026-12-19 21:58:30 gemini fallback: no JSON in reply
+2026-12-19 21:58:31 gemini fallback (gemini-3.5-flash-lite): 4 dates
+2026-12-19 21:58:31 after fallback: 4 dates
+2026-12-19 21:58:33 graded: 0/12 exact, best mark 0
+2026-12-19 21:58:33 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
+2026-12-19 21:59:05 chart is OPEN (best so far 0, attempt 3/8)
+2026-12-19 21:59:27 extraction incomplete (assignment='61d76c7e49c66a46670b0d87', 0/? dates, dom={'svg': 0, 'canvas': 1, 'img': 0, 'iframe': 0}, resp=0, tips=4); trying LLM fallback
+2026-12-19 21:59:35 gemini fallback: no JSON in reply
+2026-12-19 21:59:36 gemini fallback (gemini-3.5-flash-lite): 4 dates
+2026-12-19 21:59:36 after fallback: 4 dates
+2026-12-19 21:59:38 graded: 0/12 exact, best mark 0
+2026-12-19 21:59:38 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
+2026-12-19 22:00:10 chart is OPEN (best so far 0, attempt 4/8)
+2026-12-19 22:00:32 extraction incomplete (assignment='61d76c7e49c66a46670b0d87', 0/? dates, dom={'svg': 0, 'canvas': 1, 'img': 0, 'iframe': 0}, resp=0, tips=4); trying LLM fallback
+2026-12-19 22:00:41 gemini fallback: no JSON in reply
+2026-12-19 22:00:42 gemini fallback (gemini-3.5-flash-lite): 4 dates
+2026-12-19 22:00:42 after fallback: 4 dates
+2026-12-19 22:00:44 graded: 0/12 exact, best mark 0
+2026-12-19 22:00:44 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
+2026-12-19 22:01:16 chart is OPEN (best so far 0, attempt 5/8)
+2026-12-19 22:01:38 extraction incomplete (assignment='61d76c7e49c66a46670b0d87', 0/? dates, dom={'svg': 0, 'canvas': 1, 'img': 0, 'iframe': 0}, resp=0, tips=4); trying LLM fallback
+2026-12-19 22:01:47 gemini fallback: no JSON in reply
+2026-12-19 22:01:48 gemini fallback (gemini-3.5-flash-lite): 4 dates
+2026-12-19 22:01:48 after fallback: 4 dates
+2026-12-19 22:01:50 graded: 0/12 exact, best mark 0
+2026-12-19 22:01:50 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
+2026-12-19 22:02:22 chart is OPEN (best so far 0, attempt 6/8)
+2026-12-19 22:02:44 extraction incomplete (assignment='61d76c7e49c66a46670b0d87', 0/? dates, dom={'svg': 0, 'canvas': 1, 'img': 0, 'iframe': 0}, resp=0, tips=4); trying LLM fallback
+2026-12-19 22:02:53 gemini fallback: no JSON in reply
+2026-12-19 22:02:54 gemini fallback (gemini-3.5-flash-lite): 4 dates
+2026-12-19 22:02:54 after fallback: 4 dates
+2026-12-19 22:02:56 graded: 0/12 exact, best mark 0
+2026-12-19 22:02:56 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
+2026-12-19 22:03:28 chart is OPEN (best so far 0, attempt 7/8)
+2026-12-19 22:03:50 extraction incomplete (assignment='61d76c7e49c66a46670b0d87', 0/? dates, dom={'svg': 0, 'canvas': 1, 'img': 0, 'iframe': 0}, resp=0, tips=4); trying LLM fallback
+2026-12-19 22:03:58 gemini fallback: no JSON in reply
+2026-12-19 22:03:59 gemini fallback (gemini-3.5-flash-lite): 4 dates
+2026-12-19 22:03:59 after fallback: 4 dates
+2026-12-19 22:04:01 graded: 0/12 exact, best mark 0
+2026-12-19 22:04:01 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
+2026-12-19 22:04:33 chart is OPEN (best so far 0, attempt 8/8)
+2026-12-19 22:04:55 extraction incomplete (assignment='61d76c7e49c66a46670b0d87', 0/? dates, dom={'svg': 0, 'canvas': 1, 'img': 0, 'iframe': 0}, resp=0, tips=4); trying LLM fallback
+2026-12-19 22:05:04 gemini fallback: no JSON in reply
+2026-12-19 22:05:05 gemini fallback (gemini-3.5-flash-lite): 4 dates
+2026-12-19 22:05:05 after fallback: 4 dates
+2026-12-19 22:05:08 graded: 0/12 exact, best mark 0
+2026-12-19 22:05:08 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
+2026-12-19 22:05:40 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:05:40 attempt cap reached; still watching status
+2026-12-19 22:05:40 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
+2026-12-19 22:06:12 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:06:12 attempt cap reached; still watching status
+2026-12-19 22:06:42 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:06:42 attempt cap reached; still watching status
+2026-12-19 22:07:13 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:07:13 attempt cap reached; still watching status
+2026-12-19 22:07:43 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:07:43 attempt cap reached; still watching status
+2026-12-19 22:08:14 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:08:14 attempt cap reached; still watching status
+2026-12-19 22:08:45 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:08:45 attempt cap reached; still watching status
+2026-12-19 22:09:16 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:09:16 attempt cap reached; still watching status
+2026-12-19 22:09:46 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:09:46 attempt cap reached; still watching status
+2026-12-19 22:10:17 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:10:17 attempt cap reached; still watching status
+2026-12-19 22:10:48 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:10:48 attempt cap reached; still watching status
+2026-12-19 22:11:18 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:11:18 attempt cap reached; still watching status
+2026-12-19 22:11:49 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:11:49 attempt cap reached; still watching status
+2026-12-19 22:12:19 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:12:19 attempt cap reached; still watching status
+2026-12-19 22:12:50 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:12:50 attempt cap reached; still watching status
+2026-12-19 22:13:21 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:13:21 attempt cap reached; still watching status
+2026-12-19 22:13:51 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:13:51 attempt cap reached; still watching status
+2026-12-19 22:14:22 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:14:22 attempt cap reached; still watching status
+2026-12-19 22:14:53 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:14:53 attempt cap reached; still watching status
+2026-12-19 22:15:23 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:15:23 attempt cap reached; still watching status
+2026-12-19 22:15:54 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:15:54 attempt cap reached; still watching status
+2026-12-19 22:16:25 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:16:25 attempt cap reached; still watching status
+2026-12-19 22:16:55 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:16:55 attempt cap reached; still watching status
+2026-12-19 22:17:26 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:17:26 attempt cap reached; still watching status
+2026-12-19 22:17:57 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:17:57 attempt cap reached; still watching status
+2026-12-19 22:18:27 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:18:27 attempt cap reached; still watching status
+2026-12-19 22:18:58 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:18:58 attempt cap reached; still watching status
+2026-12-19 22:19:29 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 22:19:29 attempt cap reached; still watching status
+2026-12-19 22:19:59 full mark already recorded - nothing to do
+2026-12-19 22:19:59 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-19 22:21:16 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-19 22:21:16 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-19 22:21:19 full mark already recorded - nothing to do
+2026-12-19 22:21:19 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-19 22:22:36 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-19 22:22:37 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-19 22:22:39 full mark already recorded - nothing to do
+2026-12-19 22:22:39 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-19 22:24:09 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-19 22:24:09 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-19 22:24:12 full mark already recorded - nothing to do
+2026-12-19 22:24:12 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-19 22:25:30 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-19 22:25:30 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-19 22:25:33 full mark already recorded - nothing to do
+2026-12-19 22:25:33 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-19 22:26:47 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-19 22:26:47 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-19 22:26:50 full mark already recorded - nothing to do
+2026-12-19 22:26:50 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-19 22:28:26 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-19 22:28:26 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
+2026-12-19 22:28:28 full mark already recorded - nothing to do
+2026-12-19 22:28:28 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
+2026-12-19 22:29:41 [actions] polling /night-chart-status every 30s for 21000s (standby while AWS is live)
+2026-12-19 22:29:41 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
