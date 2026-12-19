@@ -16138,3 +16138,8 @@
 2026-12-19 21:58:31 after fallback: 4 dates
 2026-12-19 21:58:33 graded: 0/12 exact, best mark 0
 2026-12-19 21:58:33 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
+2026-12-19 21:59:05 chart is OPEN (best so far 0, attempt 3/8)
+2026-12-19 21:59:27 extraction incomplete (assignment='61d76c7e49c66a46670b0d87', 0/? dates, dom={'svg': 0, 'canvas': 1, 'img': 0, 'iframe': 0}, resp=0, tips=4); trying LLM fallback
+2026-12-19 21:59:35 gemini fallback: no JSON in reply
+2026-12-19 21:59:36 gemini fallback (gemini-3.5-flash-lite): 4 dates
+2026-12-19 21:59:36 after fallback: 4 dates
