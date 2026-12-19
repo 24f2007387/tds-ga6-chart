@@ -16136,3 +16136,5 @@
 2026-12-19 21:58:30 gemini fallback: no JSON in reply
 2026-12-19 21:58:31 gemini fallback (gemini-3.5-flash-lite): 4 dates
 2026-12-19 21:58:31 after fallback: 4 dates
+2026-12-19 21:58:33 graded: 0/12 exact, best mark 0
+2026-12-19 21:58:33 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
