@@ -44,6 +44,7 @@ jobs:
         env:
           GA6_QUERY: ${{ secrets.GA6_QUERY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           POLL_SECONDS: ${{ github.event.inputs.poll_seconds || '21000' }}

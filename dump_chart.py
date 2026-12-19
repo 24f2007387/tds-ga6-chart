@@ -28,6 +28,8 @@ OUT = os.environ.get("OUT_DIR", HERE)
 
 P = {k: v[0] for k, v in urllib.parse.parse_qs(QUERY).items()}
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_KEY_2 = os.environ.get("GEMINI_API_KEY_2", "").strip()
+GEMINI_KEYS = [k for k in (GEMINI_KEY, GEMINI_KEY_2) if k]
 GEMINI_MODEL = (os.environ.get("GEMINI_MODEL") or "gemini-flash-latest").strip()
 NVIDIA_KEY = os.environ.get("NVIDIA_API_KEY", "").strip()
 NVIDIA_MODEL = (os.environ.get("NVIDIA_MODEL") or "nvidia/nemotron-3.5-super-vl-120b-a12b").strip()
@@ -41,7 +43,7 @@ GH_API = os.environ.get("GH_API", "https://api.github.com").rstrip("/")
 GH_READ_TOKEN = (os.environ.get("GH_TOKEN") or os.environ.get("GH_PUSH_TOKEN") or "").strip()
 PUSH_TOKEN = os.environ.get("GH_PUSH_TOKEN", "").strip()
 # Mask secrets in the GitHub Actions run log only — never written to logs.txt
-for secret in (P.get("quizSign"), P.get("email"), GEMINI_KEY, NVIDIA_KEY, CLAUDE_TOKEN):
+for secret in (P.get("quizSign"), P.get("email"), GEMINI_KEY, GEMINI_KEY_2, NVIDIA_KEY, CLAUDE_TOKEN):
     if secret and os.environ.get("GITHUB_ACTIONS"):
         print(f"::add-mask::{secret}")
 
@@ -49,7 +51,7 @@ LOGFILE = os.path.join(HERE, "logs.txt")
 STATUSFILE = os.path.join(HERE, "status.json")
 LOG_MAX_LINES = 60000
 _log_writes = 0
-_SECRETS = [s for s in (P.get("quizSign"), P.get("email"), GEMINI_KEY, NVIDIA_KEY, CLAUDE_TOKEN, GH_READ_TOKEN, PUSH_TOKEN,
+_SECRETS = [s for s in (P.get("quizSign"), P.get("email"), GEMINI_KEY, GEMINI_KEY_2, NVIDIA_KEY, CLAUDE_TOKEN, GH_READ_TOKEN, PUSH_TOKEN,
                         urllib.parse.quote(P.get("quizSign", ""), safe=""),
                         urllib.parse.quote(P.get("email", ""), safe="")) if s and len(s) >= 6]
 _SECRETS.sort(key=len, reverse=True)
@@ -548,7 +550,7 @@ def gemini_extract(dump, shots, partial, assignment_hint):
     Only called when the direct parsers cannot find enough values. Uses the free
     Google AI Studio tier (GEMINI_API_KEY). Never raises.
     """
-    if not GEMINI_KEY:
+    if not GEMINI_KEYS:
         return None
     page = dump.get("page", {})
     prompt = (
@@ -576,10 +578,11 @@ def gemini_extract(dump, shots, partial, assignment_hint):
     body = {"contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
                                  "maxOutputTokens": 2048}}
-    for model in dict.fromkeys(["gemini-3-flash-preview", "gemini-3.5-flash-lite", GEMINI_MODEL]):
+    for gkey in GEMINI_KEYS:
+     for model in dict.fromkeys(["gemini-3-flash-preview", "gemini-3.5-flash-lite", GEMINI_MODEL]):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
-            code, raw = http_abs("POST", url, body, {"x-goog-api-key": GEMINI_KEY}, timeout=120)
+            code, raw = http_abs("POST", url, body, {"x-goog-api-key": gkey}, timeout=120)
         except Exception as e:  # network hiccup — stay quiet, direct parsing already tried
             log("gemini fallback error:", type(e).__name__)
             continue
