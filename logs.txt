@@ -16929,3 +16929,5 @@
 2026-12-20 03:48:49 attempt cap reached; still watching status
 2026-12-20 03:49:20 chart is OPEN (best so far 0, attempt 9/8)
 2026-12-20 03:49:20 attempt cap reached; still watching status
+2026-12-20 03:49:50 full mark already recorded - nothing to do
+2026-12-20 03:49:50 EVENT [success] done: Full mark recorded (score 1). Watcher stopped.
