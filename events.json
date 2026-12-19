@@ -470,5 +470,13 @@
   "level": "warn",
   "kind": "graded",
   "text": "Submitted 4 dates: 0/12 exact, best mark 0"
+ },
+ {
+  "id": "1797716463234-aws",
+  "t": "2026-12-19T21:41:03Z",
+  "host": "aws",
+  "level": "error",
+  "kind": "attempt_cap",
+  "text": "All 8 attempts used while the chart was open; still watching"
  }
 ]
