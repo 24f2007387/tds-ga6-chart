@@ -15037,3 +15037,18 @@
 2026-12-19 12:42:41 no chart open
 2026-12-19 12:43:07 [aws] polling /night-chart-status every 30s for 128813s
 2026-12-19 12:43:07 EVENT [info] started: Watcher started on aws: checking every 30s
+2026-12-19 12:43:09 no chart open
+2026-12-19 12:43:40 no chart open
+2026-12-19 12:44:10 no chart open
+2026-12-19 12:44:41 no chart open
+2026-12-19 12:45:11 no chart open
+2026-12-19 12:45:42 no chart open
+2026-12-19 12:46:13 no chart open
+2026-12-19 12:46:43 no chart open
+2026-12-19 12:47:14 no chart open
+2026-12-19 12:47:44 no chart open
+2026-12-19 12:48:15 no chart open
+2026-12-19 12:48:46 no chart open
+2026-12-19 12:49:16 no chart open
+2026-12-19 12:49:47 no chart open
+2026-12-19 12:50:17 no chart open
