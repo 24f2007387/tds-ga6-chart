@@ -29,6 +29,8 @@ OUT = os.environ.get("OUT_DIR", HERE)
 P = {k: v[0] for k, v in urllib.parse.parse_qs(QUERY).items()}
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = (os.environ.get("GEMINI_MODEL") or "gemini-flash-latest").strip()
+NVIDIA_KEY = os.environ.get("NVIDIA_API_KEY", "").strip()
+NVIDIA_MODEL = (os.environ.get("NVIDIA_MODEL") or "nvidia/nemotron-3.5-super-vl-120b-a12b").strip()
 CLAUDE_TOKEN = os.environ.get("CLAUDE_CODE_OAUTH_TOKEN", "").strip()
 CLAUDE_BIN = os.environ.get("CLAUDE_BIN", "claude")
 CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "sonnet")
@@ -39,7 +41,7 @@ GH_API = os.environ.get("GH_API", "https://api.github.com").rstrip("/")
 GH_READ_TOKEN = (os.environ.get("GH_TOKEN") or os.environ.get("GH_PUSH_TOKEN") or "").strip()
 PUSH_TOKEN = os.environ.get("GH_PUSH_TOKEN", "").strip()
 # Mask secrets in the GitHub Actions run log only — never written to logs.txt
-for secret in (P.get("quizSign"), P.get("email"), GEMINI_KEY, CLAUDE_TOKEN):
+for secret in (P.get("quizSign"), P.get("email"), GEMINI_KEY, NVIDIA_KEY, CLAUDE_TOKEN):
     if secret and os.environ.get("GITHUB_ACTIONS"):
         print(f"::add-mask::{secret}")
 
@@ -47,7 +49,7 @@ LOGFILE = os.path.join(HERE, "logs.txt")
 STATUSFILE = os.path.join(HERE, "status.json")
 LOG_MAX_LINES = 60000
 _log_writes = 0
-_SECRETS = [s for s in (P.get("quizSign"), P.get("email"), GEMINI_KEY, CLAUDE_TOKEN, GH_READ_TOKEN, PUSH_TOKEN,
+_SECRETS = [s for s in (P.get("quizSign"), P.get("email"), GEMINI_KEY, NVIDIA_KEY, CLAUDE_TOKEN, GH_READ_TOKEN, PUSH_TOKEN,
                         urllib.parse.quote(P.get("quizSign", ""), safe=""),
                         urllib.parse.quote(P.get("email", ""), safe="")) if s and len(s) >= 6]
 _SECRETS.sort(key=len, reverse=True)
@@ -55,7 +57,7 @@ _EMAIL_RE = re.compile(r"[A-Za-z0-9._%+-]+(@|%40)[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 # token shapes that must never reach the public repo, whatever their value
 SECRETISH = re.compile(r"quizSign=[A-Za-z0-9.%+/=_-]{20,}|v2\.\d{8,}\.[A-Za-z0-9+/=%_-]{20,}|gh[pousr]_[A-Za-z0-9]{20,}"
                        r"|github_pat_[A-Za-z0-9_]{20,}|sk-ant-[A-Za-z0-9_-]{10,}|AIza[0-9A-Za-z_-]{20,}"
-                       r"|x-access-token:[A-Za-z0-9_]{20,}")
+                       r"|nvapi-[A-Za-z0-9_-]{20,}|x-access-token:[A-Za-z0-9_]{20,}")
 
 
 def redact(text):
@@ -608,6 +610,40 @@ def gemini_extract(dump, shots, partial, assignment_hint):
     return None
 
 
+def nvidia_extract(dump, shots, partial, assignment_hint):
+    """Optional third fallback: NVIDIA NIM vision-language model (NVIDIA_API_KEY). Never raises."""
+    if not NVIDIA_KEY:
+        return None
+    prompt = llm_prompt(dump, partial, assignment_hint,
+                        "A screenshot of the rendered page is attached — read labels, tooltips and the page table from it.")
+    content = [{"type": "text", "text": prompt}]
+    if shots and len(shots[0]) < 8_000_000:
+        try:
+            content.append({"type": "image_url",
+                            "image_url": {"url": "data:image/png;base64," + base64.b64encode(shots[0]).decode()}})
+        except Exception:
+            pass
+    url = "https://integrate.api.nvidia.com/v1/chat/completions"
+    hdrs = {"Authorization": f"Bearer {NVIDIA_KEY}"}
+    for model in dict.fromkeys([NVIDIA_MODEL, "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"]):
+        body = {"model": model, "messages": [{"role": "user", "content": content}],
+                "temperature": 0, "max_tokens": 2048}
+        try:
+            code, raw = http_abs("POST", url, body, hdrs, timeout=90)
+        except Exception as e:
+            log("nvidia fallback error:", type(e).__name__)
+            continue
+        if code != 200:
+            log(f"nvidia fallback {model} HTTP {code}")
+            continue
+        d = parse_json_safe(raw.decode("utf8", "ignore")) or {}
+        txt = ((d.get("choices") or [{}])[0].get("message") or {}).get("content", "")
+        res = parse_llm_answer(txt, f"nvidia fallback ({model})")
+        if res:
+            return res
+    return None
+
+
 def expected_codes(objs):
     """Largest set of date codes that appears as a labels/x axis anywhere in the dump."""
     best = set()
@@ -646,7 +682,9 @@ def extract():
         log(f"extraction incomplete (assignment={assignment!r}, "
             f"{len(values)}/{len(expected) if expected else '?'} dates, "
             f"dom={cnt}, resp={len(dump['responses'])}, tips={len(dump['tooltips'])}); trying LLM fallback")
-        llm = claude_extract(dump, shots, values, assignment) or gemini_extract(dump, shots, values, assignment)
+        llm = (claude_extract(dump, shots, values, assignment)
+               or gemini_extract(dump, shots, values, assignment)
+               or nvidia_extract(dump, shots, values, assignment))
         if llm:
             merged = dict(llm.get("values", {}))
             merged.update(values)  # direct parsing wins on conflicts
