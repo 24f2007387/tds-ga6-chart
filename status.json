@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28T10:17:52Z",
+ "updated": "2026-12-28T18:29:56Z",
  "active": false,
  "score": 0,
- "note": "paused (kill switch)",
+ "note": "backup polling",
  "host": "actions"
 }
